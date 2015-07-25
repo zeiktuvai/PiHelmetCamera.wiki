@@ -17,3 +17,8 @@ You will need:
 * XBee Adapter kit - v1.1:                    https://www.adafruit.com/product/126
 * Raspberry Pi Camera:                        https://www.adafruit.com/products/1367
 * Raspberry Pi 2:                             https://www.adafruit.com/products/2358
+* Flex Cable for Raspberry Pi Camera:  https://www.adafruit.com/products/1730
+* Various wires for connecting components (I used dupont connectors)
+* Raspberry Pi Camera Case: [Amazon](http://www.amazon.com/LEGO-Compatible-Raspberry-official-camera/dp/B00UEMHMZ0/ref=sr_1_3?ie=UTF8&qid=1437834788&sr=8-3&keywords=lego+raspberry+pi+case)
+* A helmet of course
+
